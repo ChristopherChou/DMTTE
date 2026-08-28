@@ -27,6 +27,7 @@ if __name__ == '__main__':
     args = parser.parse_args()
     args.absPath = os.path.dirname(os.path.abspath(__file__))
     print(args.model)
+    print(args.mode)
     print(args.dataset)
     train_main(args)
     sys.exit(0)
